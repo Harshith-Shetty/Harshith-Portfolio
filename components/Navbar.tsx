@@ -64,7 +64,7 @@ export default function Navbar() {
 
         {/* Hire me CTA */}
         <a
-          href="mailto:harshithshetty@example.com"
+          href="#contact"
           className={`btn btn-primary ${styles.hireCta}`}
         >
           Hire Me
@@ -95,7 +95,11 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
-          <a href="mailto:harshithshetty@example.com" className="btn btn-primary">
+          <a
+            href="#contact"
+            className="btn btn-primary"
+            onClick={() => setMenuOpen(false)}
+          >
             Hire Me
           </a>
         </div>
